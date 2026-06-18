@@ -4,6 +4,9 @@
 
 <h2 align="center">Multi-cluster Configuration Management for Edge, Multi-Cloud, and Hybrid Cloud Systems</h2>
 
+> [!IMPORTANT]
+> This repository is archived and is no longer the active KubeStellar UI. For new deployments and current development, use [kubestellar/console](https://github.com/kubestellar/console). This README is retained for historical reference.
+
 <p align="center">
   <strong>
     <a href="https://kubestellar.io/">Read more about KubeStellar</a>
